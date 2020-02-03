@@ -1,3 +1,113 @@
-# Getting Started
+# Alma CSV User Load Manual
+
+Welcome to the Alma CSV User Loader. This application gives you the ability to load users to your Ex Libris Alma instance using a CSV file. It's implemented as a CloudApp, which means you can install it and use it directly in your Alma instance.
+
+## Getting Started
+You first need to ensure that your institution allows CloudApps and that this app is enabled. Then you can open the CloudApps pane and search for _CSV_ in the search box. Click the install button to install the app, then click the Open button. 
+
+For more information on using CloudApps in Alma, see the online help.
+
+## Configuring Profiles
+The first time you enter the app, you're taken to the settings screen. You should begin by defining a profile which describes the CSV file you wish to load. Multiple profiles are supported. Initially a single profile called _Default_ is defined.
+
+### Adding, renaming, removing profiles
+To add, rename, or remove a profile, click the plus, pencil, and trash can icons respectively. Follow the instructions in the prompts. To switch between profiles to edit the field mapping, select the profile name from the drop down.
+
+### User Type
+By default, the app loads users defined as internal. You can specify that a profile should load users defined as external by selecting the appropriate value in the drop down. For more on information on internal and external users in Alma, see [this documentation](https://developers.exlibrisgroup.com/alma/integrations/user-management).
+
+### Field Mapping
+The field mapping section is where you define the fields which are included in the CSV file and how they map to fields in Alma. The field mapping table has 3 columns:
+* Header- the name of the column in the CSV file
+* Default- the value to be used if no value is specified
+* Name- the name of the field in Alma to which the value should be mapped
+
+To add additional fields click the plus icon. To remove a field click the trash can next to the entry.
+
+When you've finished editing the profiles, click the _Save_ button. To restore the previous values, click _Reset_. To return to the main screen after editing the settings, click the _Back_ button at the top.
+
+![CSV User Load Settings](./images/csv-user-load-settings.png)
+
+See the [section below for examples](#examples) of field mappings.
+
+## Loading User Records
+To load a CSV file, select the desired profile from the profile list. Then drag the CSV file into the specified area, or click the area to browse for the file. Then click the _Load users_ button to begin the load process. Confirm the prompt and the app will begin loading the users. Progress will be shown in the results pane at the bottom. The primary ID will be displayed for each created user. If there are errors, the error message will be displayed.
+
+To begin the process again, click the _OK_ button at the end of the results pane and start over.
 
 ![CSV User Load](./images/csv-user-load.png)
+
+## Examples
+The following examples show how to handle different use cases. A snippet from a CSV File and the corresponding field mapping are displayed for each example.
+
+### Basic example
+This shows a basic example with several fields.
+```
+First Name,Last Name,Address,City,Address Type,Email,Email Type
+Josh,Testman,123 Main St,Mainville,home,josh@testman.com,school
+Harold,Henry,456 Main Ave,Anywhere,home,harold@henry.com,school
+```
+
+|Header|Default|Name|
+|------|-------|----|
+|First Name||First Name|
+|Last Name||Last Name|
+|Address||Address Line 1|
+|City||City|
+|Address Type||Address Type|
+|Email||Email address|
+|Email Type||Email address type|
+
+### Default values
+This example shows the use of default values. To use default values, define a line in the field mapping with a value for the _Default_ column. 
+
+Default values can be used with or without a column header:
+* If a column header is provided, the default value is used when the column value is empty. 
+* If no column header is defined, the default value is always used. 
+
+```
+First Name,Last Name,Email
+Josh,Testman,josh@testman.com
+Harold,Henry,harold@henry.com
+```
+
+|Header|Default|Name|
+|------|-------|----|
+|First Name||First Name|
+|Last Name||Last Name|
+|Email||Email address|
+||school|Email address type|
+
+### Multiple fields
+For fields which accept multiple values, such as addresses and email addresses, you can define multiple occurances in the CSV file. 
+
+```
+First Name,Last Name,Email,Email Address Type,Personal Email,Personal Email Type
+Josh,Testman,josh@uni.edu,school,josh@yahoo.com,personal
+```
+
+|Header|Default|Name|
+|------|-------|----|
+|First Name||First Name|
+|Last Name||Last Name|
+|Email||Email address|
+|Email Address Type||Email address type|
+|Personal Email||Email address|
+|Personal Email Type||Email address type|
+
+### Date fields
+Date fields (e.g. birth date and expiration date) must be in the yyyy-mm-dd format. 
+
+```
+First Name,Last Name,Expiration date
+Josh,Testman,2020-07-20
+```
+
+### Institution-defined fields
+
+Institution-defined fields, such as User Group and Identifier Type, should use the code rather than the description. 
+
+```
+First Name,Last Name,User group
+Josh ,Testman,ALUM
+```
