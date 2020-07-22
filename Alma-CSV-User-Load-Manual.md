@@ -1,8 +1,21 @@
-# Alma CSV User Load Manual
-
-Welcome to the Alma CSV User Loader. This application gives you the ability to load users to your Ex Libris Alma instance using a CSV file. It's implemented as a CloudApp, which means you can install it and use it directly in your Alma instance.
+## Table of Contents
+- [Getting Started](#getting-started)
+- [Configuring Profiles](#configuring-profiles)
+  * [Adding, renaming, removing profiles](#adding--renaming--removing-profiles)
+  * [User Type](#user-type)
+  * [Field Mapping](#field-mapping)
+- [Loading User Records](#loading-user-records)
+- [Examples](#examples)
+  * [Basic example](#basic-example)
+  * [Default values](#default-values)
+  * [Multiple fields](#multiple-fields)
+  * [Date fields](#date-fields)
+  * [Institution-defined fields](#institution-defined-fields)
+- [Getting Help](#getting-help)
 
 ## Getting Started
+Welcome to the Alma CSV User Loader. This application gives you the ability to load users to your Ex Libris Alma instance using a CSV file. It's implemented as a CloudApp, which means you can install it and use it directly in your Alma instance.
+
 You first need to ensure that your institution allows CloudApps and that this app is enabled. Then you can open the CloudApps pane and search for _CSV_ in the search box. Click the install button to install the app, then click the Open button. 
 
 For more information on using CloudApps in Alma, see the online help.
@@ -111,3 +124,6 @@ Institution-defined fields, such as User Group and Identifier Type, should use t
 First Name,Last Name,User group
 Josh ,Testman,ALUM
 ```
+
+## Getting Help
+If you would like to report a bug or request a feature, you can open an [issue](https://github.com/jweisman/alma-csv-user-load/issues).
