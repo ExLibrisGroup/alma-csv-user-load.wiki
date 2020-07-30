@@ -43,6 +43,42 @@ When you've finished editing the profiles, click the _Save_ button. To restore t
 
 See the [section below for examples](#examples) of field mappings.
 
+### Supported Fields
+The following fields are supported:
+* Primary ID
+* First Name
+* Middle Name
+* Last Name
+* Address Line 1
+* Address Line 2
+* City
+* State
+* Postal Code
+* Country Code
+* Address Type (home, work)
+* Email address
+* Email address type (personal, work)
+* Phone Number
+* Phone Type (home, office, mobile)
+* Identifier Type
+* Identifier Value
+* Note type
+* Note text
+* Statistical category
+* User Group
+* Campus Code
+* Preferred Language
+* Gender
+* Birth Date (yyyy-mm-dd)
+* Expiration Date (yyyy-mm-dd)
+* Purge Date (yyyy-mm-dd)
+* Password
+* Force password change (TRUE/FALSE)
+* Prefrerred First Name
+* Prefrerred Middle Name
+* Preferred Last Name
+* External System Code
+
 ## Loading User Records
 To load a CSV file, select the desired profile from the profile list. Then drag the CSV file into the specified area, or click the area to browse for the file. Then click the _Load users_ button to begin the load process. Confirm the prompt and the app will begin loading the users. Progress will be shown in the results pane at the bottom. The primary ID will be displayed for each created user. If there are errors, the error message will be displayed.
 
@@ -108,6 +144,22 @@ Josh,Testman,josh@uni.edu,school,josh@yahoo.com,personal
 |Personal Email||Email address|
 |Personal Email Type||Email address type|
 
+
+```
+First Name,Last Name,Note,Note 2
+Josh,Testman,This is my note,This is another note
+```
+
+|Header|Default|Name|
+|------|-------|----|
+|First Name||First Name|
+|Last Name||Last Name|
+|Note||Note text|
+||OTHER|Note type|
+|Note 2||Note text|
+||OTHER|Note type|
+
+
 ### Date fields
 Date fields (e.g. birth date and expiration date) must be in the yyyy-mm-dd format. 
 
@@ -117,7 +169,6 @@ Josh,Testman,2020-07-20
 ```
 
 ### Institution-defined fields
-
 Institution-defined fields, such as User Group and Identifier Type, should use the code rather than the description. 
 
 ```
