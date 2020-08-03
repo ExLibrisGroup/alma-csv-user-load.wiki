@@ -56,14 +56,18 @@ The following fields are supported:
 * State
 * Postal Code
 * Country Code
-* Address Type (home, work)
+* Address Type 
+  * home, work, school, alternative
 * Email address
-* Email address type (personal, work)
+* Email address type
+  * personal, work, school, alternative
 * Phone Number
-* Phone Type (home, office, mobile)
+* Phone Type 
+  * home, office, mobile
 * Identifier Type
 * Identifier Value
 * Note type
+  * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, GENERAL, REGISTRAR
 * Note text
 * Statistical category
 * User Group
