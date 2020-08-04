@@ -65,6 +65,7 @@ The following fields are supported:
 * Phone Type 
   * home, office, mobile
 * Identifier Type
+  * Out of the box user identifiers: BARCODE, INST_ID
 * Identifier Value
 * Note type
   * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, GENERAL, REGISTRAR
@@ -83,6 +84,7 @@ The following fields are supported:
 * Prefrerred Middle Name
 * Preferred Last Name
 * External System Code
+  * Mandatory for external users. Can be any default value. Example: SIS
 
 ## Loading User Records
 To load a CSV file, select the desired profile from the profile list. Then drag the CSV file into the specified area, or click the area to browse for the file. Then click the _Load users_ button to begin the load process. Confirm the prompt and the app will begin loading the users. Progress will be shown in the results pane at the bottom. The primary ID will be displayed for each created user. If there are errors, the error message will be displayed.
@@ -180,6 +182,38 @@ Institution-defined fields, such as User Group and Identifier Type, should use t
 First Name,Last Name,User group
 Josh ,Testman,ALUM
 ```
+
+### Full Example
+```
+user_group,univ_id,first_name,last_name,expiration_date,address_line1,address_line2,city,state,postal_code,phone_number,email_address,additional_identifier,stat_category_code1,stat_category_code2,stat_category_code3,note
+```
+
+|Header|Default|Name|
+|------|-------|----|
+|univ_id||Primary ID|
+|first_name||First Name|
+|last_name||Last Name|
+|address_line1||Address Line 1|
+||home|Address Type|
+|address_line2||Address Line 2|
+|city||City|
+|state||State|
+|postal_code||Postal Code|
+|email_address||Email address|
+||personal|Email address type|
+|phone_number||Phone Number|
+||home|Phone Type|
+|user_group||User group|
+|expiration_date||Expiration Date|
+|additional_identifier||Identifier Value|
+||BARCODE|Identifier Type|
+|stat_category_code1||Statistical category|
+|stat_category_code2||Statistical category|
+|stat_category_code3||Statistical category|
+|note||Note Text|
+||OTHER|Note Type|
+||SIS|External System Code|
+
 
 ## Getting Help
 If you would like to report a bug or request a feature, you can open an [issue](https://github.com/jweisman/alma-csv-user-load/issues).
