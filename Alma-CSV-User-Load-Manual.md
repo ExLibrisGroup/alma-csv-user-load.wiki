@@ -86,6 +86,8 @@ The following fields are supported:
 * External System Code
   * Mandatory for external users. Can be any default value. Example: SIS
 
+_Note:_ The first address, phone, and email provided is marked as preferred.
+
 ## Loading User Records
 To load a CSV file, select the desired profile from the profile list. Then drag the CSV file into the specified area, or click the area to browse for the file. Then click the _Load users_ button to begin the load process. Confirm the prompt and the app will begin loading the users. Progress will be shown in the results pane at the bottom. The primary ID will be displayed for each created user. If there are errors, the error message will be displayed.
 
