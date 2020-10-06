@@ -3,6 +3,7 @@
 - [Configuring Profiles](#configuring-profiles)
   * [Adding, renaming, removing profiles](#adding--renaming--removing-profiles)
   * [User Type](#user-type)
+  * [Profile Type](#profile-type)
   * [Field Mapping](#field-mapping)
   * [Supported Fields](#supported-fields)
 - [Loading User Records](#loading-user-records)
