@@ -30,6 +30,9 @@ To add, rename, or remove a profile, click the plus, pencil, and trash can icons
 ### User Type
 By default, the app loads users defined as internal. You can specify that a profile should load users defined as external by selecting the appropriate value in the drop down. For more on information on internal and external users in Alma, see [this documentation](https://developers.exlibrisgroup.com/alma/integrations/user-management).
 
+### Profile Type
+The CSV User Loader supports three different profile types: Add, Add/Update, and Delete. Update and delete profiles require a primary user ID as one of the fields. The update process is "swap all" - any fields provided in the input are replaced in the user record. Lists such as addresses, phone numbers, and email addresses are replaced completely. 
+
 ### Field Mapping
 The field mapping section is where you define the fields which are included in the CSV file and how they map to fields in Alma. The field mapping table has 3 columns:
 * Header- the name of the column in the CSV file
