@@ -72,7 +72,7 @@ The following fields are supported:
   * Out of the box user identifiers: BARCODE, INST_ID
 * Identifier Value
 * Note type
-  * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, GENERAL, REGISTRAR
+  * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, POPUP (General), REGISTRAR
 * Note text
 * Statistical category
 * User Group
