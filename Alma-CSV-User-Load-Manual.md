@@ -90,6 +90,7 @@ The following fields are supported:
 * Preferred Last Name
 * External System Code
   * Mandatory for external users. Can be any default value. Example: SIS
+* Record Type (CONTACT, PUBLIC, STAFF)
 
 _Note:_ The first address, phone, and email provided is marked as preferred.
 
