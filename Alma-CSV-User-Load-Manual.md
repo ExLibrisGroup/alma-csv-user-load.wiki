@@ -93,6 +93,7 @@ The following fields are supported:
 * Record Type (CONTACT, PUBLIC, STAFF)
 * Job Category
   * From the Job Category code table. See job_category in the [documentation](https://developers.exlibrisgroup.com/alma/apis/docs/xsd/rest_user.xsd/?tags=PUT#user) for a list of allowed values
+* PIN Number
 
 _Note:_ The first address, phone, and email provided is marked as preferred.
 
