@@ -2,6 +2,7 @@
 - [Getting Started](#getting-started)
 - [Configuring Profiles](#configuring-profiles)
   * [Adding, renaming, removing profiles](#adding--renaming--removing-profiles)
+  * [Importing and exporting profiles](#importing-and-exporting-profiles)
   * [User Type](#user-type)
   * [Profile Type](#profile-type)
   * [Field Mapping](#field-mapping)
@@ -27,6 +28,12 @@ The first time you enter the app, you're taken to the settings screen. You shoul
 
 ### Adding, renaming, removing profiles
 To add, rename, or remove a profile, click the plus, pencil, and trash can icons respectively. Follow the instructions in the prompts. To switch between profiles to edit the field mapping, select the profile name from the drop down.
+
+### Importing and exporting profiles
+You can share profiles between users. Click the _Share_ button to reveal a menu which enables the following options:
+* _Export all profiles_: Export all of the user's profiles to a file
+* _Export current profile_: Export the currently selected profile to a file
+* _Import profile(s)_: Opens a file selection window to select a file previously exported with one of the export options. A dialog will be presented which shows the names of the profile(s) to be added or replaced. Note that profiles of the same name will be replaced, so be sure to read the dialog carefully to avoid unexpected results. To restore the previous settings click the _Restore_ button or navigate back to the home page.
 
 ### User Type
 By default, the app loads users defined as internal. You can specify that a profile should load users defined as external by selecting the appropriate value in the drop down. For more on information on internal and external users in Alma, see [this documentation](https://developers.exlibrisgroup.com/alma/integrations/user-management).
