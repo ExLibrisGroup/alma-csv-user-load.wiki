@@ -81,6 +81,7 @@ The following fields are supported:
 * Note type
   * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, POPUP (General), REGISTRAR
 * Note visible to patrons (true/false)
+* Note pops up in patron services (true/false)
 * Note text
 * Statistical category
 * User Group
@@ -203,8 +204,8 @@ Josh ,Testman,ALUM
 
 ### Full Example
 ```
-user_group,univ_id,first_name,last_name,expiration_date,address_line1,address_line2,city,state,postal_code,phone_number,email_address,additional_identifier,stat_category_code1,stat_category_code2,stat_category_code3,note,note_visible
-staff,12345,Harry,Tester,2030-01-01,123 Test St,,Testville,,12345,412-444-4444,test@yahoo.com,abc123,B2,B3,,This is a note,true
+user_group,univ_id,first_name,last_name,expiration_date,address_line1,address_line2,city,state,postal_code,phone_number,email_address,additional_identifier,stat_category_code1,stat_category_code2,stat_category_code3,note,note_visible,popup_note
+staff,12345,Harry,Tester,2030-01-01,123 Test St,,Testville,,12345,412-444-4444,test@yahoo.com,abc123,B2,B3,,This is a note,true,true
 ```
 
 |Header|Default|Name|
