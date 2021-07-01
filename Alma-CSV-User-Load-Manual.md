@@ -80,7 +80,7 @@ The following fields are supported:
   * Out of the box user identifiers: BARCODE, INST_ID
 * Identifier Value
 * Note type
-  * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, POPUP (General), REGISTRAR
+  * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, POPUP (General), REGISTAR
 * Note visible to patrons (true/false)
 * Note pops up in patron services (true/false)
 * Note text
