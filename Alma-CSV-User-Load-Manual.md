@@ -106,6 +106,7 @@ The following fields are supported:
 * Title
   * From the User Title code table. See the [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/050Administration/040Configuring_User_Management/040User_Details_Configuration#Configuring_User_Titles) for how to configure this field
 * User Status
+* Resource Sharing Library (library code)
 
 _Note:_ The first address, phone, and email provided is marked as preferred.
 
