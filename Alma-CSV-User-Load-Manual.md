@@ -18,11 +18,11 @@
 - [Getting Help](#getting-help)
 
 ## Getting Started
-Welcome to the Alma CSV User Loader. This application gives you the ability to load users to your Ex Libris Alma instance using a CSV file. It's implemented as a CloudApp, which means you can install it and use it directly in your Alma instance.
+Welcome to the Alma CSV User Loader. This application gives you the ability to load users to your Ex Libris Alma instance using a CSV file. It's implemented as a Cloud App, which means you can install it and use it directly in your Alma instance.
 
-You first need to ensure that your institution allows CloudApps and that this app is enabled. Then you can open the CloudApps pane and search for _CSV_ in the search box. Click the install button to install the app, then click the Open button. 
+You first need to ensure that your institution allows Cloud Apps and that this app is enabled. Then you can open the Cloud Apps pane and search for _CSV_ in the search box. Click the install button to install the app, then click the Open button. 
 
-For more information on using CloudApps in Alma, see the online help.
+For more information on using Cloud Apps in Alma, see the online help.
 
 ## Configuring Profiles
 The first time you enter the app, you're taken to the settings screen. You should begin by defining a profile which describes the CSV file you wish to load. Multiple profiles are supported. Initially a single profile called _Default_ is defined.
@@ -40,7 +40,7 @@ You can share profiles between users. Click the _Share_ button to reveal a menu 
 By default, the app loads users defined as internal. You can specify that a profile should load users defined as external by selecting the appropriate value in the drop down. For more on information on internal and external users in Alma, see [this documentation](https://developers.exlibrisgroup.com/alma/integrations/user-management).
 
 ### Profile Type
-The CSV User Loader supports three different profile types: Add, Add/Update, and Delete. Update and delete profiles require a primary user ID as one of the fields. The update process is "swap all" - any fields provided in the input are replaced in the user record. Lists such as addresses, phone numbers, and email addresses are replaced completely. 
+The CSV User Loader supports three different profile types: Add, Add/Update, and Delete. Update and delete profiles require a primary user ID as one of the fields. The update process is "swap all" - any fields provided in the input are replaced in the user record. Lists such as addresses, phone numbers, and email addresses are replaced completely. This applies to internal segments for external users as well. 
 
 ### Field Mapping
 The field mapping section is where you define the fields which are included in the CSV file and how they map to fields in Alma. The field mapping table has 3 columns:
