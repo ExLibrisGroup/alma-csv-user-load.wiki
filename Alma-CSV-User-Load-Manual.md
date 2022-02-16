@@ -64,6 +64,9 @@ The following fields are supported:
 * Last Name
 * Address Line 1
 * Address Line 2
+* Address Line 3
+* Address Line 4
+* Address Line 5
 * City
 * State
 * Postal Code
