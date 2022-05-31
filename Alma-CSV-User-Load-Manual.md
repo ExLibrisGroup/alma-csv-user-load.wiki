@@ -75,7 +75,7 @@ The following fields are supported:
   * home, work, school, alternative
 * Email address
 * Email address type
-  * personal, work, school, alternative
+  * personal, work, school, alternative, ccAddress
 * Phone Number
 * Phone Type 
   * home, office, mobile
