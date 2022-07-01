@@ -105,6 +105,7 @@ The following fields are supported:
 * Record Type (CONTACT, PUBLIC, STAFF)
 * Job Category
   * From the Job Category code table. See job_category in the [documentation](https://developers.exlibrisgroup.com/alma/apis/docs/xsd/rest_user.xsd/?tags=PUT#user) for a list of allowed values
+* Job Description
 * PIN Number
 * Title
   * From the User Title code table. See the [online help](https://knowledge.exlibrisgroup.com/Alma/Product_Documentation/010Alma_Online_Help_(English)/050Administration/040Configuring_User_Management/040User_Details_Configuration#Configuring_User_Titles) for how to configure this field
