@@ -90,7 +90,7 @@ The following fields are supported:
 * Statistical category
 * User Group
 * Campus Code
-* Preferred Language
+* Preferred Language (use the language code, not the language name)
 * Gender
 * Birth Date (yyyy-mm-dd)
 * Expiration Date (yyyy-mm-dd)
