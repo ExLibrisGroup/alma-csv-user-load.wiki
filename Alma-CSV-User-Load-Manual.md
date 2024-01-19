@@ -82,6 +82,7 @@ The following fields are supported:
 * Identifier Type
   * Out of the box user identifiers: BARCODE, INST_ID
 * Identifier Value
+* Identifier Note
 * Note type
   * OTHER (viewable in Discovery), LIBRARY, ADDRESS, BARCODE, CIRCULATION, ERP, POPUP (General), REGISTAR
 * Note visible to patrons (true/false)
