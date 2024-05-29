@@ -89,7 +89,7 @@ The following fields are supported:
 * Note pops up in patron services (true/false)
 * Note text
 * Statistical category
-* User Group
+* User Group (use the user group code, not the description)
 * Campus Code
 * Preferred Language (use the language code, not the language name)
 * Gender
